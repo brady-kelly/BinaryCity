@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="BinaryCity.AppHost/BinaryCity.AppHost.csproj" />
+  <Project Path="BinaryCity.ServiceDefaults/BinaryCity.ServiceDefaults.csproj" />
+  <Project Path="BinaryCityMvc/BinaryCityMvc.csproj" />
+</Solution>
